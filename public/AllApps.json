@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://play-lh.googleusercontent.com/wUZp2gNvX3mLkmzhq2FyTVSwRdtfWC-Fcx0lt8Xo1TxufvThvbAxgty7WpfARX6tLMxG",
+    "title": "TaskMaster Pro",
+    "companyName": "NextGen Apps Ltd",
+    "id": 1,
+    "description": "A smart to-do app that uses AI to organize and prioritize your daily tasks automatically.",
+    "size": 25,
+    "reviews": 5400,
+    "ratingAvg": 4.6,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 240 },
+      { "name": "3 star", "count": 480 },
+      { "name": "4 star", "count": 1020 },
+      { "name": "5 star", "count": 3540 }
+    ]
+  },
+  {
+    "image": "https://cdn.produkto.io/logo-templates/66d37def778d29ead29157b1/fit-track.webp",
+    "title": "FitTrack",
+    "companyName": "Healthify Co.",
+    "id": 2,
+    "description": "Track your workouts, calories, and sleep patterns with precision analytics and AI suggestions.",
+    "size": 40,
+    "reviews": 8750,
+    "ratingAvg": 4.8,
+    "downloads": 25,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 310 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 6030 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZHLUMKHta5TUUtkPmYoH7KOubkbzMYhYYug&s",
+    "title": "PhotoCraft Studio",
+    "companyName": "VisionSoft",
+    "id": 3,
+    "description": "Advanced photo editing app with background remover, filters, and AI portrait enhancer.",
+    "size": 80,
+    "reviews": 21000,
+    "ratingAvg": 4.3,
+    "downloads": 50,
+    "ratings": [
+      { "name": "1 star", "count": 1050 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 9350 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/019/540/542/non_2x/sync-cloud-logo-or-icon-sign-symbol-vector.jpg",
+    "title": "NoteSync Cloud",
+    "companyName": "BrightDesk Labs",
+    "id": 4,
+    "description": "Sync notes, reminders, and documents across devices securely with cloud encryption.",
+    "size": 18,
+    "reviews": 6800,
+    "ratingAvg": 4.5,
+    "downloads": 16,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 3330 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/k8f0H2C/app5.png",
+    "title": "BudgetBuddy",
+    "companyName": "Finwise Solutions",
+    "id": 5,
+    "description": "Manage your personal finances, track spending, and save money using smart insights.",
+    "size": 30,
+    "reviews": 3200,
+    "ratingAvg": 4.2,
+    "downloads": 9,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 290 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1050 },
+      { "name": "5 star", "count": 1080 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/pLKs5bx/app6.png",
+    "title": "LangEase",
+    "companyName": "PolyTech Global",
+    "id": 6,
+    "description": "Learn new languages fast with real-time AI pronunciation feedback and gamified lessons.",
+    "size": 55,
+    "reviews": 9500,
+    "ratingAvg": 4.7,
+    "downloads": 31,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 430 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 1700 },
+      { "name": "5 star", "count": 6220 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/QQm1hf7/app7.png",
+    "title": "TuneFlow",
+    "companyName": "MelodyWorks",
+    "id": 7,
+    "description": "Stream and download music, create playlists, and discover trending artists worldwide.",
+    "size": 60,
+    "reviews": 28000,
+    "ratingAvg": 4.4,
+    "downloads": 7,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 2100 },
+      { "name": "3 star", "count": 4200 },
+      { "name": "4 star", "count": 8100 },
+      { "name": "5 star", "count": 11800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/vLf1t9x/app8.png",
+    "title": "TravelEase",
+    "companyName": "SkyLink Innovations",
+    "id": 8,
+    "description": "Plan trips, find flights, hotels, and travel deals in one smart and intuitive app.",
+    "size": 42,
+    "reviews": 15000,
+    "ratingAvg": 4.6,
+    "downloads": 45,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 7600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/jbcpjh5/app9.png",
+    "title": "MindSpace",
+    "companyName": "CalmTech Studio",
+    "id": 9,
+    "description": "Meditation and mindfulness app helping you focus, relax, and sleep better every day.",
+    "size": 35,
+    "reviews": 11200,
+    "ratingAvg": 4.8,
+    "downloads": 28,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 450 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 7450 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/yWkMbyH/app10.png",
+    "title": "EduVerse",
+    "companyName": "Learnify Systems",
+    "id": 10,
+    "description": "Interactive e-learning platform offering free courses, quizzes, and certifications.",
+    "size": 70,
+    "reviews": 15600,
+    "ratingAvg": 4.5,
+    "downloads": 38,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 950 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 7950 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/hdCj2Lp/app11.png",
+    "title": "ShopSmart",
+    "companyName": "DealMate Ltd",
+    "id": 11,
+    "description": "Find the best deals and discounts online, compare prices, and save money while shopping.",
+    "size": 50,
+    "reviews": 8900,
+    "ratingAvg": 4.4,
+    "downloads": 22,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 4900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Fz8xVn5/app12.png",
+    "title": "CryptoTrack",
+    "companyName": "BitWave Technologies",
+    "id": 12,
+    "description": "Monitor cryptocurrency prices, set alerts, and get AI-driven investment insights.",
+    "size": 48,
+    "reviews": 10200,
+    "ratingAvg": 4.3,
+    "downloads": 26,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 950 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 4850 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/2FvLnVH/app13.png",
+    "title": "QuickScan",
+    "companyName": "DocuVision Ltd",
+    "id": 13,
+    "description": "Fast document scanner app with auto crop, OCR text extraction, and PDF export.",
+    "size": 28,
+    "reviews": 7600,
+    "ratingAvg": 4.6,
+    "downloads": 18,
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 850 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 4270 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/9y1VhZK/app14.png",
+    "title": "Foodly",
+    "companyName": "TasteHub Co.",
+    "id": 14,
+    "description": "Order your favorite meals, discover new restaurants, and get fast delivery near you.",
+    "size": 60,
+    "reviews": 21200,
+    "ratingAvg": 4.7,
+    "downloads": 58,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 11900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/T8FxVYw/app15.png",
+    "title": "EcoTrack",
+    "companyName": "Greenify Labs",
+    "id": 15,
+    "description": "Track your carbon footprint and get tips on how to live a more sustainable lifestyle.",
+    "size": 36,
+    "reviews": 5200,
+    "ratingAvg": 4.5,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 850 },
+      { "name": "4 star", "count": 1550 },
+      { "name": "5 star", "count": 2200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Msm4fCV/app16.png",
+    "title": "HomeSync",
+    "companyName": "SmartNest",
+    "id": 16,
+    "description": "Control your smart home devices, automate routines, and monitor energy usage easily.",
+    "size": 58,
+    "reviews": 13200,
+    "ratingAvg": 4.4,
+    "downloads": 30,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/FHYyYJb/app17.png",
+    "title": "StoryVerse",
+    "companyName": "Readify Studio",
+    "id": 17,
+    "description": "Read and write interactive stories, share with others, and join a creative community.",
+    "size": 62,
+    "reviews": 9800,
+    "ratingAvg": 4.6,
+    "downloads": 21,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 5300 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/jyqQ6xn/app18.png",
+    "title": "WeatherPro+",
+    "companyName": "ClimateX Labs",
+    "id": 18,
+    "description": "Accurate weather forecasts, radar maps, and severe weather alerts in real time.",
+    "size": 33,
+    "reviews": 14400,
+    "ratingAvg": 4.7,
+    "downloads": 35,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 9200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/dtRrhyc/app19.png",
+    "title": "GameBoost",
+    "companyName": "PlayZone Ltd",
+    "id": 19,
+    "description": "Optimize your phone’s performance for gaming and track FPS, temperature, and battery.",
+    "size": 45,
+    "reviews": 17800,
+    "ratingAvg": 4.3,
+    "downloads": 42,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4300 },
+      { "name": "5 star", "count": 7800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/gdr4syd/app20.png",
+    "title": "TimeHero",
+    "companyName": "Boostify Apps",
+    "id": 20,
+    "description": "Boost productivity with AI-powered focus sessions, timers, and progress tracking.",
+    "size": 27,
+    "reviews": 6200,
+    "ratingAvg": 4.8,
+    "downloads": 15,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 3700 }
+    ]
+  }
+]

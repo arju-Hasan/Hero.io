@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://play-lh.googleusercontent.com/wUZp2gNvX3mLkmzhq2FyTVSwRdtfWC-Fcx0lt8Xo1TxufvThvbAxgty7WpfARX6tLMxG",
+    "title": "TaskMaster Pro",
+    "companyName": "NextGen Apps Ltd",
+    "id": 1,
+    "description": "A smart to-do app that uses AI to organize and prioritize your daily tasks automatically.",
+    "size": 25,
+    "reviews": 5400,
+    "ratingAvg": 4.6,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 240 },
+      { "name": "3 star", "count": 480 },
+      { "name": "4 star", "count": 1020 },
+      { "name": "5 star", "count": 3540 }
+    ]
+  },
+  {
+    "image": "https://cdn.produkto.io/logo-templates/66d37def778d29ead29157b1/fit-track.webp",
+    "title": "FitTrack",
+    "companyName": "Healthify Co.",
+    "id": 2,
+    "description": "Track your workouts, calories, and sleep patterns with precision analytics and AI suggestions.",
+    "size": 40,
+    "reviews": 8750,
+    "ratingAvg": 4.8,
+    "downloads": 25,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 310 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 6030 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZHLUMKHta5TUUtkPmYoH7KOubkbzMYhYYug&s",
+    "title": "PhotoCraft Studio",
+    "companyName": "VisionSoft",
+    "id": 3,
+    "description": "Advanced photo editing app with background remover, filters, and AI portrait enhancer.",
+    "size": 80,
+    "reviews": 21000,
+    "ratingAvg": 4.3,
+    "downloads": 50,
+    "ratings": [
+      { "name": "1 star", "count": 1050 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 9350 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/019/540/542/non_2x/sync-cloud-logo-or-icon-sign-symbol-vector.jpg",
+    "title": "NoteSync Cloud",
+    "companyName": "BrightDesk Labs",
+    "id": 4,
+    "description": "Sync notes, reminders, and documents across devices securely with cloud encryption.",
+    "size": 18,
+    "reviews": 6800,
+    "ratingAvg": 4.5,
+    "downloads": 16,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 3330 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/k8f0H2C/app5.png",
+    "title": "BudgetBuddy",
+    "companyName": "Finwise Solutions",
+    "id": 5,
+    "description": "Manage your personal finances, track spending, and save money using smart insights.",
+    "size": 30,
+    "reviews": 3200,
+    "ratingAvg": 4.2,
+    "downloads": 9,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 290 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1050 },
+      { "name": "5 star", "count": 1080 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/pLKs5bx/app6.png",
+    "title": "LangEase",
+    "companyName": "PolyTech Global",
+    "id": 6,
+    "description": "Learn new languages fast with real-time AI pronunciation feedback and gamified lessons.",
+    "size": 55,
+    "reviews": 9500,
+    "ratingAvg": 4.7,
+    "downloads": 31,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 430 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 1700 },
+      { "name": "5 star", "count": 6220 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/QQm1hf7/app7.png",
+    "title": "TuneFlow",
+    "companyName": "MelodyWorks",
+    "id": 7,
+    "description": "Stream and download music, create playlists, and discover trending artists worldwide.",
+    "size": 60,
+    "reviews": 28000,
+    "ratingAvg": 4.4,
+    "downloads": 7,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 2100 },
+      { "name": "3 star", "count": 4200 },
+      { "name": "4 star", "count": 8100 },
+      { "name": "5 star", "count": 11800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/vLf1t9x/app8.png",
+    "title": "TravelEase",
+    "companyName": "SkyLink Innovations",
+    "id": 8,
+    "description": "Plan trips, find flights, hotels, and travel deals in one smart and intuitive app.",
+    "size": 42,
+    "reviews": 15000,
+    "ratingAvg": 4.6,
+    "downloads": 45,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 7600 }
+    ]
+  }
+]
