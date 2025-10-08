@@ -12,6 +12,7 @@ const TrendingApps = () => {
     // console.log(Apps);
     const data = Apps.slice(0, 8);
     
+    
     //  console.log(data);
     //  const {image, title, ratingAvg, downloads } = data;
     return (
@@ -23,10 +24,12 @@ const TrendingApps = () => {
           </p>
           {/* data loding */}
           <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4'>
+            
             <Suspense fallback={<PropagateLoader />}>
               {data.map((app, index) => (
-                <Link to="/details">
-                <div key={index}>
+                <Link key={index} to={`/details/${app.id}`}>
+                <div className='hover:scale-110 transition ease ease-in-out'
+                 key={index}>
                   <div className='bg-white m-4 p-4 rounded-2xl'>
                     <img className='h-100 rounded-2xl object-cover' src={app.image} alt="apps logo" />
                   <h2 className='text-2xl py-4'> {app.title}</h2>

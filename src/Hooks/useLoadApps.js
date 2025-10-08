@@ -9,7 +9,7 @@ const useLoadApps = () => {
 
     useEffect(()=>{
         setLoading(true)
-        axios.get("/AllApps.json")
+        axios.get("../AllApps.json") 
         .then(data=>setApps(data.data))
         .catch(err =>setError(err))
         .finally(()=> setLoading(false))

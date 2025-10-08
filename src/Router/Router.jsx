@@ -10,6 +10,7 @@ export const router = createBrowserRouter([
     path: "/",
     Component: Root,
     errorElement: <Error></Error>,
+    hydrateFallbackElement: <p>loading..........</p>,
     children:[
         {
             path:"/",
@@ -21,7 +22,7 @@ export const router = createBrowserRouter([
             Component: AllApps,
         },
         {
-            path:'/details',
+            path:'/details/:id',
             Component: Detalis,
         }
     ]

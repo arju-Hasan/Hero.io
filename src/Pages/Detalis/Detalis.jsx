@@ -1,12 +1,84 @@
 import React from 'react';
+import { useParams } from 'react-router';
+import useLoadApps from '../../Hooks/useLoadApps';
+import { Download } from "lucide-react";
+import imgD from '../../assets/icon-downloads.png'
+import imgRa from '../../assets/icon-ratings.png'
+import imgRe from '../../assets/icon-review.png'
 
 const Detalis = () => {
+      const appData = useLoadApps();
+      const { Apps, loading } = appData;
+         console.log(Apps);
+    const {id} = useParams();
+    const singleApp = Apps.find(p=> String(p.id) === id )
+    if (loading) return <p>loading...........</p>
+ 
+    const { title, image, companyName, size, downloads, ratingAvg, reviews } =
+      singleApp;
+
+    const handelInstalled = ()=>{
+        const localList = JSON.parse(localStorage.getItem("Installed"))
+        let updateList = [];
+        if(localList) {
+            updateList = [...localList, singleApp]
+        } else {
+            updateList.push(singleAppj)
+        }
+
+        localStorage.setItem("Installed", JSON.stringify(singleApp));
+
+    }
+
     return (
-        <div className="bg-[#f5f4f4]">
-            <div className="w-11/12 mx-auto">
-                <h2>this is details page</h2>
-            </div>    
+      <div className="bg-[#f5f4f4]">
+        <div className="w-11/12 mx-auto">
+        {/* app detalis */}
+          <div className="flex bg-[#d3b07c21] p-4 rounded-xl gap-4 ">
+            <img
+              className="h-100 w-100 rounded-xl object-cover"
+              src={image}
+              alt=""
+            />
+            <div className="px-5">
+              <h2 className="text-4xl font-bold p-4">SmPlan: {title}</h2>
+              <p className="text-2xl text-gray-500 p-4">
+                Developed by:{" "}
+                <span className="text-[#632EE3] ">{companyName}</span>{" "}
+              </p>
+              <div className="flex gap-6 md:gap-10 lg:gap-15 justify-around items-center p-4">
+                <div>
+                  <img src={imgD} alt="" />
+                  <p className="text-xl p-2">Downloads</p>
+                  <span className="text-5xl font-bold">{downloads}M </span>
+                </div>
+                <div>
+                  <img src={imgRa} alt="" />
+                  <p className="text-xl p-2">Average Ratings</p>
+                  <span className="text-5xl font-bold">{ratingAvg} </span>
+                </div>
+                <div>
+                  <img src={imgRe} alt="" />
+                  <p className="text-xl p-2">Total Reviews</p>
+                  <span className="text-5xl font-bold">{reviews}K </span>
+                </div>
+              </div>
+            <button onClick={handelInstalled} className="btn bg-[#46ad60] text-white ">
+                Install Now ({size} MB)
+              </button>
+            </div>
+          </div>
+          {/* rechat to rating */}
+          <div>
+
+          </div>
+
+
+
+
+
         </div>
+      </div>
     );
 };
 
