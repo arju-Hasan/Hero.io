@@ -13,20 +13,14 @@ const AllApps = () => {
   const { Apps, loading, error } = appData;
   
 
-
   const [search, setSearch] = useState("");
-
-  // 🔍 Filter apps based on title
-//   const filteredApps = data.filter((app) =>
-//   app.title.toLowerCase().replace(/\s+/g, "").includes(search.toLowerCase().replace(/\s+/g, ""))
-// );
 const trem = search.trim().toLocaleLowerCase()
 const searchApp = trem ? 
       Apps.filter((app) =>
        app.title.toLowerCase().replace(/\s+/g, "").includes(search.toLowerCase().replace(/\s+/g, ""))) 
       : Apps
 
-if (loading) return <p>loading...........</p>;
+// if (loading) return <p>loading...........</p>;
     return (
       <div className="bg-[#f5f4f4] min-h-screen">
         <div className="w-11/12 mx-auto py-8">
@@ -40,8 +34,6 @@ if (loading) return <p>loading...........</p>;
           <div className="flex justify-between items-center flex-wrap gap-4 mb-6">
             <h2 className="font-bold text-xl">
               Apps Found : ({searchApp.length})
-
-
             </h2>
             <input
               type="search"
@@ -51,40 +43,39 @@ if (loading) return <p>loading...........</p>;
               className="border border-gray-300 rounded-lg px-4 py-2 w-60 focus:outline-none focus:ring-2 focus:ring-purple-400"
             />
           </div>
-          {/* {filteredApps.length > 0 ? ( */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-            <Suspense fallback={<PropagateLoader />}>
-              {searchApp.map((app, index) => (
-                <Link key={index} to={`/details/${app.id}`}>
-                {/* <Link key={index} to={`/details`}> */}
-                  <div className="bg-white m-4 p-4 rounded-2xl hover:shadow-lg transition-all duration-300 hover:scale-110 transition ease ease-in-out">
-                    <img
-                      className="h-100 w-full rounded-2xl object-cover"
-                      src={app.image}
-                      alt="app logo"
-                    />
-                    <h2 className="text-2xl py-4 font-semibold text-gray-800">
-                      {app.title}
-                    </h2>
-
-                    <div className="flex justify-between items-center">
-                      <span className="bg-[#F1F5E8] px-4 py-2 text-[#00D390] text-xl rounded-xl flex items-center font-bold gap-2">
-                        <Download size={18} />
-                        {app.downloads}M
-                      </span>
-                      <h2 className="text-[#FF8811] bg-[#FFF0E1] rounded-xl text-xl px-4 py-2 flex items-center font-bold gap-2">
-                        <FaStar />
-                        {app.ratingAvg}
+          {searchApp.length > 0 ? (
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+              <Suspense fallback={<PropagateLoader />}>
+                {searchApp.map((app, index) => (
+                  <Link key={index} to={`/details/${app.id}`}>
+                    <div className="bg-white m-4 p-4 rounded-2xl hover:shadow-lg transition-all duration-300 hover:scale-110 transition ease ease-in-out">
+                      <img
+                        className="h-100 w-full rounded-2xl object-cover"
+                        src={app.image}
+                        alt="app logo"
+                      />
+                      <h2 className="text-2xl py-4 font-semibold text-gray-800">
+                        {app.title}
                       </h2>
+
+                      <div className="flex justify-between items-center">
+                        <span className="bg-[#F1F5E8] px-4 py-2 text-[#00D390] text-xl rounded-xl flex items-center font-bold gap-2">
+                          <Download size={18} />
+                          {app.downloads}M
+                        </span>
+                        <h2 className="text-[#FF8811] bg-[#FFF0E1] rounded-xl text-xl px-4 py-2 flex items-center font-bold gap-2">
+                          <FaStar />
+                          {app.ratingAvg}
+                        </h2>
+                      </div>
                     </div>
-                  </div>
-                </Link>
-              ))}
-            </Suspense>
-          </div>
-          {/* ) : (
-         <AppError></AppError>
-       )} */}
+                  </Link>
+                ))}
+              </Suspense>
+            </div>
+          ) : (
+            <AppError></AppError>
+          )}
         </div>
       </div>
     );};

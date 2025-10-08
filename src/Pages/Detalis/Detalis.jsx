@@ -1,21 +1,32 @@
-import React from 'react';
+import React, { useState } from "react";
 import { useParams } from 'react-router';
 import useLoadApps from '../../Hooks/useLoadApps';
 import { Download } from "lucide-react";
 import imgD from '../../assets/icon-downloads.png'
 import imgRa from '../../assets/icon-ratings.png'
 import imgRe from '../../assets/icon-review.png'
+import Chart from '../Chart/Chart';
 
 const Detalis = () => {
       const appData = useLoadApps();
       const { Apps, loading } = appData;
-         console.log(Apps);
+        //  console.log(Apps);
     const {id} = useParams();
     const singleApp = Apps.find(p=> String(p.id) === id )
+    const [isInstalled, setIsInstalled] = useState(false);
     if (loading) return <p>loading...........</p>
  
-    const { title, image, companyName, size, downloads, ratingAvg, reviews } =
-      singleApp;
+    const {
+      title,
+      image,
+      companyName,
+      size,
+      downloads,
+      ratingAvg,
+      reviews,
+      ratings,
+      description,
+    } = singleApp;
 
 const handelInstalled = () => {
   const localList = JSON.parse(localStorage.getItem("Installed"));
@@ -23,7 +34,9 @@ const handelInstalled = () => {
 
   if (localList) {
     const isDuplicate = localList.some(p=> p.id === singleApp.id)
-    if (isDuplicate) return alert("❌ already installed!");
+    if (isDuplicate)       
+      return alert("❌ already installed!");
+      setIsInstalled(true);
     updateList = [...localList, singleApp];
   } else {
     updateList.push(singleApp);    
@@ -34,10 +47,13 @@ const handelInstalled = () => {
 
 
 
+
+
+
     return (
       <div className="bg-[#f5f4f4]">
         <div className="w-11/12 mx-auto">
-        {/* app detalis */}
+          {/* app detalis */}
           <div className="flex bg-[#d3b07c21] p-4 rounded-xl gap-4 ">
             <img
               className="h-100 w-100 rounded-xl object-cover"
@@ -67,20 +83,28 @@ const handelInstalled = () => {
                   <span className="text-5xl font-bold">{reviews}K </span>
                 </div>
               </div>
-            <button onClick={handelInstalled} className="btn bg-[#46ad60] text-white ">
-                Install Now ({size} MB)
+              <button
+                onClick={handelInstalled}
+                disabled={isInstalled}
+                className={`btn rounded-md text-white ${
+                  isInstalled
+                    ? "bg-[#46ad62] cursor-not-allowed"
+                    : "bg-[#46ad60]"
+                }`}
+              >
+                {isInstalled ? "Installed ✅" : `Install Now (${size} MB)`}
               </button>
             </div>
           </div>
           {/* rechat to rating */}
           <div>
-
+            <h2 className="text-2xl font-semibold p-6">Ratings</h2>
+            <Chart ratings={ratings}></Chart>
+            <div className="pb-10">
+              <h2 className="text-2xl font-semibold p-6">description</h2>
+              <p className="p-4  text-gray-500">{description}</p>
+            </div>
           </div>
-
-
-
-
-
         </div>
       </div>
     );

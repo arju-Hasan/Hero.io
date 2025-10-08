@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import imgD from "../../assets/icon-downloads.png";
 import imgRa from "../../assets/icon-ratings.png";
 import imgRe from "../../assets/icon-review.png";
+import AppError from "../../Components/Error/AppError";
 
 const Installed = () => {
   const [Installed, setInstalled] = useState([]);
@@ -59,9 +60,10 @@ const Installed = () => {
             </label>
           </div>
         </div>
-        {/* content */}
-
-        {sortedItem.map((id) => (
+        {/* content  sortedItem */}
+        {
+            sortedItem.length !== 0 ?
+             sortedItem.map((id) => (
           <div className="grid gap-5" key={id}>
             <div className="flex justify-between items-center bg-[#dd972d21] rounded-xl gap-4 m-4 ">
               <div className="flex p-4 ">
@@ -92,13 +94,19 @@ const Installed = () => {
                 </div>
               </div>
               <div>
-                <button onClick={() => handelRemove(id.id)} className="btn m-4">
+                <button
+                  onClick={() => handelRemove(id.id)}
+                  className="btn m-4 bg-green-600 text-white"
+                >
                   Uninstall
                 </button>
               </div>
             </div>
           </div>
-        ))}
+        ))
+        : <AppError></AppError>
+        }
+       
       </div>
     </div>
   );
