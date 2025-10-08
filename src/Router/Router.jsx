@@ -5,13 +5,14 @@ import Error from "../Components/Error/Error";
 import AllApps from "../Pages/Apps/AllApps";
 import Detalis from "../Pages/Detalis/Detalis";
 import Installed from "../Pages/Installed/Installed";
+import Loader from "../Components/Loader/loader";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
     errorElement: <Error></Error>,
-    hydrateFallbackElement: <p>loading..........</p>,
+    hydrateFallbackElement: <Loader></Loader>,
     children: [
       {
         path: "/",

@@ -1,9 +1,10 @@
 import React, { Suspense } from 'react';
-import { PropagateLoader } from 'react-spinners';
 import { Download } from 'lucide-react';
 import { FaStar } from "react-icons/fa";
 import { Link } from 'react-router';
 import useLoadApps from '../../Hooks/useLoadApps';
+import Loader from '../../Components/Loader/loader';
+
 
 
 
@@ -18,14 +19,14 @@ const TrendingApps = () => {
     return (
       <div className="bg-[#f5f4f4]">
         <div className="w-11/12 mx-auto pt-8 pb-25">
-          <h2 className="text-4xl font-bold p-4 text-center">Trending Apps</h2>
+          <h2 className="text-4xl font-bold p-4 text-center ">Trending Apps  </h2>
           <p className="text-center pb-8">
             Explore All Trending Apps on the Market developed by us
           </p>
           {/* data loding */}
           <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4'>
             
-            <Suspense fallback={<PropagateLoader />}>
+            <Suspense fallback={<Loader></Loader>}>
               {data.map((app, index) => (
                 <Link key={index} to={`/details/${app.id}`}>
                 <div className='hover:scale-110 transition ease ease-in-out'

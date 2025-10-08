@@ -24,7 +24,7 @@ const Chart = ({ ratings }) => {
             tickLine={false}
           />
           <Tooltip />
-          <Bar dataKey="count" fill="#FF8811" barSize={32} />
+          <Bar dataKey="count" fill="green" barSize={32} />
         </BarChart>
       </ResponsiveContainer>
     </div>
