@@ -17,18 +17,22 @@ const Detalis = () => {
     const { title, image, companyName, size, downloads, ratingAvg, reviews } =
       singleApp;
 
-    const handelInstalled = ()=>{
-        const localList = JSON.parse(localStorage.getItem("Installed"))
-        let updateList = [];
-        if(localList) {
-            updateList = [...localList, singleApp]
-        } else {
-            updateList.push(singleAppj)
-        }
+const handelInstalled = () => {
+  const localList = JSON.parse(localStorage.getItem("Installed"));
+  let updateList = [];
 
-        localStorage.setItem("Installed", JSON.stringify(singleApp));
+  if (localList) {
+    const isDuplicate = localList.some(p=> p.id === singleApp.id)
+    if (isDuplicate) return alert("❌ already installed!");
+    updateList = [...localList, singleApp];
+  } else {
+    updateList.push(singleApp);    
+  }
+  localStorage.setItem("Installed", JSON.stringify(updateList));
+  return alert("✔ thanks adding");
+};
 
-    }
+
 
     return (
       <div className="bg-[#f5f4f4]">
