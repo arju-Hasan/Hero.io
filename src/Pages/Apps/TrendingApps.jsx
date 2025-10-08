@@ -3,11 +3,16 @@ import { PropagateLoader } from 'react-spinners';
 import { Download } from 'lucide-react';
 import { FaStar } from "react-icons/fa";
 import { Link } from 'react-router';
+import useLoadApps from '../../Hooks/useLoadApps';
 
 
 
-const TrendingApps = ({data}) => {
-     console.log(data);
+const TrendingApps = () => {
+    const { Apps, loading, error } = useLoadApps();
+    // console.log(Apps);
+    const data = Apps.slice(0, 8);
+    
+    //  console.log(data);
     //  const {image, title, ratingAvg, downloads } = data;
     return (
       <div className="bg-[#f5f4f4]">
