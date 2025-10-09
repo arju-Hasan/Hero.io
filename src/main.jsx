@@ -5,6 +5,7 @@ import { RouterProvider } from "react-router/dom";
 import { router } from './Router/Router';
 import { ToastContainer, Bounce } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import ScrollToTop from './Components/ScrollToTop/ScrollToTop';
 
 
 
@@ -24,5 +25,6 @@ createRoot(document.getElementById("root")).render(
       theme="dark"
       transition={Bounce}
     />
+    <ScrollToTop></ScrollToTop>
   </StrictMode>
 );
