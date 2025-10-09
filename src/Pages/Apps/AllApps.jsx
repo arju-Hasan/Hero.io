@@ -19,8 +19,6 @@ const searchApp = trem ?
       Apps.filter((app) =>
        app.title.toLowerCase().replace(/\s+/g, "").includes(search.toLowerCase().replace(/\s+/g, ""))) 
       : Apps
-
-// if (loading) return <p>loading...........</p>;
     return (
       <div className="bg-[#f5f4f4] min-h-screen">
         <div className="w-11/12 mx-auto py-8">
@@ -45,8 +43,14 @@ const searchApp = trem ?
           </div>
           {searchApp.length > 0 ? (
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-              <Suspense fallback={<PropagateLoader />}>
-                {searchApp.map((app, index) => (
+                {loading ? (
+            <Loader />
+          ) : error ? (
+            <div className="text-center py-10 text-red-500 font-bold">
+              <Error></Error>
+            </div>
+          ) : (
+                searchApp.map((app, index) => (
                   <Link key={index} to={`/details/${app.id}`}>
                     <div className="bg-white m-4 p-4 rounded-2xl hover:shadow-lg transition-all duration-300 hover:scale-110 transition ease ease-in-out">
                       <img
@@ -70,8 +74,9 @@ const searchApp = trem ?
                       </div>
                     </div>
                   </Link>
-                ))}
-              </Suspense>
+                ))
+                )}
+             
             </div>
           ) : (
             <AppError></AppError>
