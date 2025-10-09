@@ -1,25 +1,50 @@
 import { House } from "lucide-react";
-import { Link } from "react-router";
+import { Link, useLocation } from "react-router";
 import { FaHome } from "react-icons/fa";
 
 const Navbar = () => {
+  const location = useLocation();
   const Links = (
     <>
       <Link to="/">
-        <li className="m-2 hover:underline">Home</li>
+        <li
+          className={`m-2 hover:underline ${
+            location.pathname === "/"
+              ? "text-[#9F62F2] underline font-bold"
+              : ""
+          }`}
+        >
+          Home
+        </li>
       </Link>
       <Link to="/apps">
-        <li className="m-2 hover:underline">Apps</li>
+        <li
+          className={`m-2 hover:underline ${
+            location.pathname === "/apps"
+              ? "text-[#9F62F2] underline font-bold"
+              : ""
+          }`}
+        >
+          Apps
+        </li>
       </Link>
       <Link to="/installation">
-        <li className="m-2 hover:underline">Installation</li>
+        <li
+          className={`m-2 hover:underline ${
+            location.pathname === "/installation"
+              ? "text-[#9F62F2] underline font-bold"
+              : ""
+          }`}
+        >
+          Installation
+        </li>
       </Link>
     </>
   );
 
   return (
     <div>
-      <div className="navbar bg-base-100 shadow-sm">
+      <div className="navbar bg-[#f5f4f4] shadow-sm">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

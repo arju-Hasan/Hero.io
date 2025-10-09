@@ -6,6 +6,7 @@ import imgD from "../../assets/icon-downloads.png";
 import imgRa from "../../assets/icon-ratings.png";
 import imgRe from "../../assets/icon-review.png";
 import Chart from "../Chart/Chart";
+import Loader from "../../Components/Loader/loader";
 
 const Detalis = () => {
   const appData = useLoadApps();
@@ -14,7 +15,7 @@ const Detalis = () => {
   const { id } = useParams();
   const singleApp = Apps.find((p) => String(p.id) === id);
   const [isInstalled, setIsInstalled] = useState(false);
-  if (loading) return <p>loading...........</p>;
+  if (loading) return <Loader></Loader>;
 
   const {
     title,

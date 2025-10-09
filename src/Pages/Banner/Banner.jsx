@@ -22,31 +22,30 @@ const Banner = () => {
               turn your ideas into digital experiences that truly make an
               impact.
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 justify-center items-center gap-5 m-10">
-              <a
-                className="flex justify-center object-cover items-center rounded-xl p-3 border-2 border-r-orange-300"
-                href="https://play.google.com/store/apps"
+               <div className="flex flex-col md:flex-row justify-center items-center gap-4 mt-4">
+               <a className="flex justify-center items-center rounded-xl p-2 border border-orange-300"
+               href="https://play.google.com/store/apps"
               >
-                <img
-                  src={google}
-                  alt="google play store logo"
-                  className="object-cover w-10 h-10"
-                />
-                <span className="font-semibold text-xl px-2">Google Play</span>
-              </a>
+            <img
+             src={google}
+             alt="google play store logo"
+             className="object-cover w-10 h-10"
+             />
+             <button className="font-semibold text-xl px-2">Google Play</button>
+             </a>
 
-              <a
-                className="flex justify-center object-cover items-center rounded-xl p-3 border-2 border-r-orange-300"
-                href="https://www.apple.com/app-store/"
-              >
-                <img
-                  src={app}
-                  alt="app store logo"
-                  className="object-cover w-10 h-10"
-                />
-                <span className="font-semibold text-xl px-2">App Store</span>
-              </a>
-            </div>
+            <a
+               className="flex justify-center items-center rounded-xl p-2 border border-orange-300"
+             href="https://www.apple.com/app-store/"
+            >
+            <img
+             src={app}
+             alt="app store logo"
+             className="object-cover w-10 h-10"
+           />
+            <span className="font-semibold text-xl px-2">App Store</span>
+           </a>
+           </div>            
           </div>
           {/* section Bottom */}
           <div className=" grid justify-center pt-4">

@@ -41,44 +41,44 @@ const AllApps = () => {
             className="border border-gray-300 rounded-lg px-4 py-2 w-60 focus:outline-none focus:ring-2 focus:ring-purple-400 input-control w-full max-w-xs"
           />
         </div>
-        {searchApp.length > 0 ? (
+        {loading ? (
+          <div className="flex justify-center items-center py-10">
+            <PropagateLoader color="#632EE3" size={15} />
+          </div>
+        ) : error ? (
+          <div className="text-center py-10 text-red-500 font-bold">
+            <AppError />
+          </div>
+        ) : searchApp.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4">
-            {loading ? (
-              <Loader />
-            ) : error ? (
-              <div className="text-center py-10 text-red-500 font-bold">
-                <Error></Error>
-              </div>
-            ) : (
-              searchApp.map((app, index) => (
-                <Link key={index} to={`/details/${app.id}`}>
-                  <div className="bg-white m-4 p-4 rounded-2xl hover:shadow-lg transition-all duration-300 hover:scale-110 transition ease ease-in-out">
-                    <img
-                      className="h-100 w-full rounded-2xl object-cover"
-                      src={app.image}
-                      alt="app logo"
-                    />
-                    <h2 className="text-2xl py-4 font-semibold text-gray-800">
-                      {app.title}
-                    </h2>
+            {searchApp.map((app, index) => (
+              <Link key={index} to={`/details/${app.id}`}>
+                <div className="bg-white m-4 p-4 rounded-2xl hover:shadow-lg transition-all duration-300 hover:scale-110 ease-in-out">
+                  <img
+                    className="sm:h-35 md:h-50 lg:h-60 xl:h-70 w-full rounded-2xl object-cover"
+                    src={app.image}
+                    alt="app logo"
+                  />
+                  <h2 className="text-2xl py-4 font-semibold text-gray-800">
+                    {app.title}
+                  </h2>
 
-                    <div className="flex justify-between items-center">
-                      <span className="bg-[#F1F5E8] px-4 py-2 text-[#00D390] text-xl rounded-xl flex items-center font-bold gap-2">
-                        <Download size={18} />
-                        {app.downloads}M
-                      </span>
-                      <h2 className="text-[#FF8811] bg-[#FFF0E1] rounded-xl text-xl px-4 py-2 flex items-center font-bold gap-2">
-                        <FaStar />
-                        {app.ratingAvg}
-                      </h2>
-                    </div>
+                  <div className="flex justify-between items-center">
+                    <span className="bg-[#F1F5E8] px-4 py-2 text-[#00D390] text-xl rounded-xl flex items-center font-semibold gap-2">
+                      <Download size={18} />
+                      {app.downloads}M
+                    </span>
+                    <h2 className="text-[#FF8811] bg-[#FFF0E1] rounded-xl text-xl px-4 py-2 flex items-center font-semibold gap-2">
+                      <FaStar />
+                      {app.ratingAvg}
+                    </h2>
                   </div>
-                </Link>
-              ))
-            )}
+                </div>
+              </Link>
+            ))}
           </div>
         ) : (
-          <AppError></AppError>
+          <AppError />
         )}
       </div>
     </div>
