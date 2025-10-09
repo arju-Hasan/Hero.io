@@ -40,7 +40,7 @@ const searchApp = trem ?
               placeholder="Search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="border border-gray-300 rounded-lg px-4 py-2 w-60 focus:outline-none focus:ring-2 focus:ring-purple-400"
+              className="border border-gray-300 rounded-lg px-4 py-2 w-60 focus:outline-none focus:ring-2 focus:ring-purple-400 input-control w-full max-w-xs"
             />
           </div>
           {searchApp.length > 0 ? (

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useParams } from 'react-router';
 import useLoadApps from '../../Hooks/useLoadApps';
-import { Download } from "lucide-react";
+import { toast } from "react-toastify";
 import imgD from '../../assets/icon-downloads.png'
 import imgRa from '../../assets/icon-ratings.png'
 import imgRe from '../../assets/icon-review.png'
@@ -34,18 +34,17 @@ const handelInstalled = () => {
 
   if (localList) {
     const isDuplicate = localList.some(p=> p.id === singleApp.id)
-    if (isDuplicate)       
-      return alert("❌ already installed!");
-      setIsInstalled(true);
+    if (isDuplicate)  {     
+      return toast(`❌${title} already installed!`);
+    }
+    setIsInstalled(true);
     updateList = [...localList, singleApp];
   } else {
     updateList.push(singleApp);    
   }
   localStorage.setItem("Installed", JSON.stringify(updateList));
-  return alert("✔ thanks adding");
+  return toast(`✅${title} installed`);
 };
-
-
 
 
 
@@ -86,13 +85,13 @@ const handelInstalled = () => {
               <button
                 onClick={handelInstalled}
                 disabled={isInstalled}
-                className={`btn rounded-md text-white ${
+                className={`bg-green-600 text-white py-3 px-5 rounded text-xl font-semibold transition-all duration-300 ${
                   isInstalled
-                    ? "bg-[#46ad62] cursor-not-allowed"
-                    : "bg-[#46ad60]"
+                    ? "cursor-not-allowed bg-green-600 disabled:bg-green-700 disabled:opacity-100"
+                    : "cursor-pointer hover:bg-green-700"
                 }`}
               >
-                {isInstalled ? "Installed ✅" : `Install Now (${size} MB)`}
+                {isInstalled ? "Installed ✔" : `Install Now (${size} MB)`}
               </button>
             </div>
           </div>
@@ -101,7 +100,7 @@ const handelInstalled = () => {
             <h2 className="text-2xl font-semibold p-6">Ratings</h2>
             <Chart ratings={ratings}></Chart>
             <div className="pb-10">
-              <h2 className="text-2xl font-semibold p-6">description</h2>
+              <h2 className="text-2xl font-semibold p-6">Description</h2>
               <p className="p-4  text-gray-500">{description}</p>
             </div>
           </div>
@@ -111,3 +110,4 @@ const handelInstalled = () => {
 };
 
 export default Detalis;
+

@@ -39,7 +39,7 @@ const Navbar = () => {
               </div>
               <ul
                 tabIndex={0}
-                className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow hover:cursor-pointer font-bold"
+                className="menu text-xl menu-sm dropdown-content bg-base-900 bg-gray-300 rounded-box z-1 mt-3 w-52 p-2 shadow hover:cursor-pointer font-bold"
               >
                 {Links}
               </ul>
@@ -47,14 +47,14 @@ const Navbar = () => {
             <div>
               <a className="flex" href="/">
                 <img className="h-10" src="/logo.png" alt="logo" />
-                <span className="btn btn-ghost text-xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent hover:cursor-pointer ">
+                <span className="btn btn-ghost text-xl p-0 md:p-2 lg:p-4 font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent hover:cursor-pointer ">
                   HERO.IO
                 </span>
               </a>
             </div>
           </div>
           <div className="navbar-center hidden lg:flex">
-            <ul className="menu menu-horizontal px-1 hover:cursor-pointer font-bold">
+            <ul className="menu text-xl menu-horizontal px-1 hover:cursor-pointer font-bold">
               {Links}
             </ul>
           </div>

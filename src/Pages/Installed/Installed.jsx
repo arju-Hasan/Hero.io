@@ -3,6 +3,7 @@ import imgD from "../../assets/icon-downloads.png";
 import imgRa from "../../assets/icon-ratings.png";
 import imgRe from "../../assets/icon-review.png";
 import AppError from "../../Components/Error/AppError";
+import { toast } from "react-toastify";
 
 const Installed = () => {
   const [Installed, setInstalled] = useState([]);
@@ -30,7 +31,7 @@ const Installed = () => {
     const updateList = localList.filter((p) => p.id !== id);
     localStorage.setItem("Installed", JSON.stringify(updateList));
     setInstalled(updateList);
-    alert("Removed successfully ❌");
+    toast("Uninstall successfully ❎");
   };
 
   return (
