@@ -29,7 +29,7 @@ const TrendingApps = () => {
           ) : data && data.length > 0 ? (
             data.map((app, index) => (
               <Link key={index} to={`/details/${app.id}`}>
-                <div className="hover:scale-105 transition ease-in-out duration-300">
+                <div className="hover:scale-105 shadow-sm transition ease-in-out duration-300">
                   <div className="bg-white m-4 p-4 rounded-2xl">
                     <img
                       className="sm:h-36 md:h-48 lg:h-60 xl:h-64 w-full rounded-2xl object-cover"

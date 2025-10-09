@@ -8,6 +8,10 @@ import { toast } from "react-toastify";
 const Installed = () => {
   const [Installed, setInstalled] = useState([]);
   const [sortOrder, setSortOrder] = useState("none");
+
+  const [showModal, setShowModal] = useState(false);//
+  const [selectedId, setSelectedId] = useState(null);//
+
   useEffect(() => {
     const saveList = JSON.parse(localStorage.getItem("Installed"));
     if (saveList) setInstalled(saveList);
@@ -24,13 +28,29 @@ const Installed = () => {
       return Installed;
     }
   })();
+  // const handelRemove = (id) => {
+  //   const localList = JSON.parse(localStorage.getItem("Installed")) || [];
+  //   const updateList = localList.filter((p) => p.id !== id);
+  //   localStorage.setItem("Installed", JSON.stringify(updateList));
+  //   setInstalled(updateList);
+  //   toast("Uninstall successfully ❎");
+  // };
+
+  //
   const handelRemove = (id) => {
+    setSelectedId(id);
+    setShowModal(true);
+  };
+  const confirmRemove = () => {
     const localList = JSON.parse(localStorage.getItem("Installed")) || [];
-    const updateList = localList.filter((p) => p.id !== id);
+    const updateList = localList.filter((p) => p.id !== selectedId);
     localStorage.setItem("Installed", JSON.stringify(updateList));
     setInstalled(updateList);
-    toast("Uninstall successfully ❎");
+    setShowModal(false);
+    setSelectedId(null);
+    toast("❎ Uninstalled successfully!");
   };
+  //
 
   return (
     <div className="bg-[#f5f4f4]">
@@ -44,7 +64,7 @@ const Installed = () => {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 mt-10 w-full gap-4 md:gap-0">
             <h2 className="font-bold text-xl text-center md:text-left">
-              {Installed.length} Apps Found
+              ({Installed.length}) Apps Found
             </h2>
             <label className="form-control w-full max-w-xs justify-self-end">
               <select
@@ -103,7 +123,7 @@ const Installed = () => {
                 <div>
                   <button
                     onClick={() => handelRemove(id.id)}
-                    className="btn m-4 bg-green-600 text-white"
+                    className="btn m-4 bg-red-500 text-white"
                   >
                     Uninstall
                   </button>
@@ -115,6 +135,29 @@ const Installed = () => {
           <AppError></AppError>
         )}
       </div>
+      {showModal && (
+        <div className="fixed inset-0 flex justify-center items-center bg-opacity-40 z-50">
+          <div className=" flex flex-col justify-center items-center gap-6 bg-white p-6 rounded-2xl shadow-lg text-center w-100 h-80">
+            <h3 className="text-xl font-bold mb-4 text-gray-800">
+              Are you sure you want to uninstall?
+            </h3>
+            <div className="flex justify-center gap-4">
+              <button
+                onClick={confirmRemove}
+                className="bg-red-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-red-700 transition-all"
+              >
+                Yes
+              </button>
+              <button
+                onClick={() => setShowModal(false)}
+                className="bg-gray-300 text-gray-800 px-5 py-2 rounded-lg font-semibold hover:bg-gray-400 transition-all"
+              >
+                No
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

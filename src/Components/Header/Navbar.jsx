@@ -1,4 +1,6 @@
 import { Link, useLocation } from "react-router";
+import { House } from "lucide-react";
+import { FaAppStoreIos } from "react-icons/fa6";
 
 
 const Navbar = () => {
@@ -23,7 +25,7 @@ const Navbar = () => {
               ? "text-[#9F62F2] underline font-bold"
               : ""
           }`}
-        >
+        > 
           Apps
         </li>
       </Link>
@@ -73,7 +75,7 @@ const Navbar = () => {
             <a className="flex" href="/">
               <img className="h-10" src="/logo.png" alt="logo" />
               <span className="btn btn-ghost text-xl p-0 md:p-2 lg:p-4 font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent hover:cursor-pointer ">
-                HERO.IO
+                HERO.IO 
               </span>
             </a>
           </div>

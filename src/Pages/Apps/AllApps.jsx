@@ -53,7 +53,7 @@ const AllApps = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4">
             {searchApp.map((app, index) => (
               <Link key={index} to={`/details/${app.id}`}>
-                <div className="bg-white m-4 p-4 rounded-2xl hover:shadow-lg transition-all duration-300 hover:scale-110 ease-in-out">
+                <div className="bg-white m-4 p-4 rounded-2xl  hover:shadow-lg transition-all duration-300 hover:scale-105 shadow-md ease-in-out">
                   <img
                     className="sm:h-35 md:h-50 lg:h-60 xl:h-70 w-full rounded-2xl object-cover"
                     src={app.image}

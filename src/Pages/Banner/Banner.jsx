@@ -21,7 +21,7 @@ const Banner = () => {
               impact.
             </p>
               <div className="flex flex-col md:flex-row justify-center items-center gap-4 mt-4 md:py-5 lg:py-8">
-               <a className="flex justify-center items-center rounded-xl p-2 border border-orange-300"
+               <a className="flex justify-center items-center hover:text-white  hover:bg-[#9F62F2] rounded-xl p-2 border border-orange-300"
                href="https://play.google.com/store/apps"
               >
             <img
@@ -33,7 +33,7 @@ const Banner = () => {
              </a>
 
             <a
-               className="flex justify-center items-center rounded-xl p-2 border border-orange-300"
+               className="flex justify-center items-center rounded-xl p-2 hover:text-white hover:bg-[#9F62F2] border border-orange-300"
              href="https://www.apple.com/app-store/"
             >
             <img
@@ -41,7 +41,7 @@ const Banner = () => {
              alt="app store logo"
              className="object-cover w-10 h-10"
            />
-            <span className="font-semibold text-xl px-2">App Store</span>
+            <span className="font-semibold  text-xl px-2">App Store</span>
            </a>
            </div>            
           </div>
