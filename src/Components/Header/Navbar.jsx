@@ -64,7 +64,7 @@ const Navbar = () => {
               className="flex justify-center items-center gap-2 rounded-lg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-2 hover:cursor-pointer"
             >
               <img className="h-6" src="/git-hub.webp" alt="git-hub logo" />
-              <span className="font-bold text-2xl text-white">Contribute</span>
+              <span className="font-bold text-lg md:text-xl lg:text-2xl text-white">Contribute</span>
             </a>
           </div>
         </div>
