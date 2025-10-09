@@ -22,7 +22,7 @@ const Banner = () => {
               turn your ideas into digital experiences that truly make an
               impact.
             </p>
-               <div className="flex flex-col md:flex-row justify-center items-center gap-4 mt-4">
+              <div className="flex flex-col md:flex-row justify-center items-center gap-4 mt-4 md:py-5 lg:py-8">
                <a className="flex justify-center items-center rounded-xl p-2 border border-orange-300"
                href="https://play.google.com/store/apps"
               >

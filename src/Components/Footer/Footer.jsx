@@ -1,7 +1,7 @@
 import twitterIcon from "../../assets/icon-twitter.png";
 import linkedinIcon from "../../assets/icon-linkedin.png";
 import facebookIcon from "../../assets/icon-facebook.png";
-import { DivideCircle } from "lucide";
+
 
 const Footer = () => {
   return (
