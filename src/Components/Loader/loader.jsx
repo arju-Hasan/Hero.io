@@ -15,8 +15,6 @@ const Loader = () => {
   );
 };
 
-
-
 const StyledWrapper = styled.div`
   .loading {
     --speed-of-animation: 0.9s;

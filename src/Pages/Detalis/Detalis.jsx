@@ -53,32 +53,32 @@ const handelInstalled = () => {
       <div className="bg-[#f5f4f4]">
         <div className="w-11/12 mx-auto">
           {/* app detalis */}
-          <div className="flex bg-[#d3b07c21] p-4 rounded-xl gap-4 ">
+          <div className="grid grid-cols-1 md:grid-cols-3 bg-[#d3b07c21] p-4 rounded-xl gap-4 ">
             <img
               className="h-100 w-100 rounded-xl object-cover"
               src={image}
               alt=""
             />
-            <div className="px-5">
+            <div className="px-5 md:col-span-2">
               <h2 className="text-4xl font-bold p-4">SmPlan: {title}</h2>
               <p className="text-2xl text-gray-500 p-4">
                 Developed by:{" "}
                 <span className="text-[#632EE3] ">{companyName}</span>{" "}
               </p>
-              <div className="flex gap-6 md:gap-10 lg:gap-15 justify-around items-center p-4">
-                <div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10 lg:gap-15 justify-center md:justify-around  items-center p-4">
+                <div className="grid grid-cols-3 md:grid-cols-1 justify-center">
                   <img src={imgD} alt="" />
-                  <p className="text-xl p-2">Downloads</p>
+                  <p className="text-xl p-2 hidden md:block">Downloads</p>
                   <span className="text-5xl font-bold">{downloads}M </span>
                 </div>
-                <div>
+                <div className="grid grid-cols-3 md:grid-cols-1  justify-center">
                   <img src={imgRa} alt="" />
-                  <p className="text-xl p-2">Average Ratings</p>
+                  <p className="text-xl p-2 hidden md:bloc">Average Ratings</p>
                   <span className="text-5xl font-bold">{ratingAvg} </span>
                 </div>
-                <div>
+                <div className="grid grid-cols-3 md:grid-cols-1  justify-center">
                   <img src={imgRe} alt="" />
-                  <p className="text-xl p-2">Total Reviews</p>
+                  <p className="text-xl p-2 hidden md:bloc">Total Reviews</p>
                   <span className="text-5xl font-bold">{reviews}K </span>
                 </div>
               </div>
