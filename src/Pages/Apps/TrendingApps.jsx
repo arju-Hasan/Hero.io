@@ -17,7 +17,6 @@ const TrendingApps = () => {
         <p className="text-center pb-8">
           Explore All Trending Apps on the Market developed by us
         </p>
-        {/* data loding */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-4">
           {loading ? (
             <div className="col-span-full flex justify-center items-center h-64">

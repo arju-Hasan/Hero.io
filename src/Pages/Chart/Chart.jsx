@@ -1,13 +1,4 @@
-import React from "react";
-import {
-  Bar,
-  BarChart,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
-
+import {Bar, BarChart, ResponsiveContainer, Tooltip, XAxis, YAxis,} from "recharts";
 
 const Chart = ({ ratings }) => {
   const reverseData = [...ratings].reverse();
@@ -24,7 +15,7 @@ const Chart = ({ ratings }) => {
             tickLine={false}
           />
           <Tooltip />
-          <Bar dataKey="count" fill="green" barSize={32} />
+          <Bar dataKey="count" fill="green" barSize={40} />
         </BarChart>
       </ResponsiveContainer>
     </div>

@@ -7,15 +7,17 @@ import imgRa from "../../assets/icon-ratings.png";
 import imgRe from "../../assets/icon-review.png";
 import Chart from "../Chart/Chart";
 import Loader from "../../Components/Loader/loader";
+import Error from "../../Components/Error/Error";
 
 const Detalis = () => {
   const appData = useLoadApps();
-  const { Apps, loading } = appData;
+  const { Apps, loading, error } = appData;
   //  console.log(Apps);
   const { id } = useParams();
   const singleApp = Apps.find((p) => String(p.id) === id);
   const [isInstalled, setIsInstalled] = useState(false);
   if (loading) return <Loader></Loader>;
+  if (error)  return <Error></Error>
 
   const {
     title,
@@ -38,11 +40,11 @@ const Detalis = () => {
       if (isDuplicate) {
         return toast(`❌${title} already installed!`);
       }
-      setIsInstalled(true);
       updateList = [...localList, singleApp];
     } else {
       updateList.push(singleApp);
     }
+    setIsInstalled(true);
     localStorage.setItem("Installed", JSON.stringify(updateList));
     return toast(`✅${title} installed`);
   };
@@ -50,12 +52,11 @@ const Detalis = () => {
   return (
     <div className="bg-[#f5f4f4]">
       <div className="w-11/12 mx-auto">
-        {/* app detalis */}
         <div className="grid grid-cols-1 md:grid-cols-3 bg-[#d3b07c21] p-4 rounded-xl gap-4 ">
           <img
             className="h-100 w-100 rounded-xl object-cover"
             src={image}
-            alt=""
+            alt="image"
           />
           <div className="px-5 md:col-span-2">
             <h2 className="text-4xl font-bold p-4">SmPlan: {title}</h2>
@@ -93,7 +94,6 @@ const Detalis = () => {
             </button>
           </div>
         </div>
-        {/* rechat to rating */}
         <div>
           <h2 className="text-2xl font-semibold p-6">Ratings</h2>
           <Chart ratings={ratings}></Chart>

@@ -35,8 +35,7 @@ const Installed = () => {
   return (
     <div className="bg-[#f5f4f4]">
       <div className="w-11/12 mx-auto">
-        {/* banner section */}
-        <div className="grid items-center p-4 m-4 w-full">
+        <div className="grid items-center p-4 w-full">
           <h2 className="text-3xl font-bold text-center">
             Your Installed Apps
           </h2>
@@ -61,7 +60,6 @@ const Installed = () => {
             </label>
           </div>
         </div>
-        {/* content  sortedItem */}
         {sortedItem.length !== 0 ? (
           sortedItem.map((id) => (
             <div className="grid gap-5" key={id}>
@@ -72,7 +70,9 @@ const Installed = () => {
                     src={id.image}
                     alt=""
                   />
-                  <div className="block md:hidden font-semibold">{id.title}</div>
+                  <div className="block md:hidden font-semibold">
+                    {id.title}
+                  </div>
                   <div className="px-5 hidden md:block">
                     <h2 className="text-4xl font-bold p-4">
                       SmPlan: {id.title}

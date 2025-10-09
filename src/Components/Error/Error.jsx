@@ -1,4 +1,3 @@
-import React from "react";
 import error from "../../assets/error-404.png";
 import Navbar from "../Header/Navbar";
 import Footer from "../Footer/Footer";

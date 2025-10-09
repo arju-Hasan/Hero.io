@@ -7,7 +7,6 @@ const Footer = () => {
   return (
     <div className="bg-black">
       <div className=" max-w-11/12 mx-auto flex justify-between items-center">
-        {/* left side */}
         <div>
           <a className="flex" href="/">
             <img className="h-10" src="/logo.png" alt="logo" />
@@ -16,7 +15,6 @@ const Footer = () => {
             </span>
           </a>
         </div>
-        {/* right side */}
         <div>
           <h2 className="text-white text-2xl font-semibold p-4">Social Links</h2>
           <div className="flex gap-7 p-4">
@@ -36,7 +34,6 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      {/* copyright */}
       <div className="text-md text-white p-4 grid items-center justify-center">
         Copyright © {new Date().getFullYear()} - All right reserved       
        </div>

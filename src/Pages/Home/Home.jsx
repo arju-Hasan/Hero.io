@@ -1,4 +1,3 @@
-import React from "react";
 import Banner from "../Banner/Banner";
 import Trusted from "../Trusted/Trusted";
 import TrendingApps from "../Apps/TrendingApps";

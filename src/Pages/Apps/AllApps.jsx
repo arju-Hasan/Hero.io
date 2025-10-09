@@ -1,4 +1,4 @@
-import React, { Suspense, useState } from "react";
+import { useState } from "react";
 import { PropagateLoader } from "react-spinners";
 import { Download } from "lucide-react";
 import { FaStar } from "react-icons/fa";
