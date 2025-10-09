@@ -1,4 +1,4 @@
-import error from "../../assets/error-404.png";
+import errorImg from "../../assets/error-404.png";
 import Navbar from "../Header/Navbar";
 import Footer from "../Footer/Footer";
 import { Link } from "react-router";
@@ -11,7 +11,7 @@ const Error = () => {
         <Navbar></Navbar>
       </nav>
       <main className="flex-grow w-full grid justify-center items-center">
-        <img src={error} alt="Error page img" />
+        <img src={errorImg} alt="Error page img" />
         <div>
           <h2 className="text-4xl font-semibold text-center">
             Oops, page not found!
