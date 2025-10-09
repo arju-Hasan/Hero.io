@@ -3,8 +3,8 @@ import styled from "styled-components";
 
 const Loader = () => {
   return (
-    <StyledWrapper>
-      <div className="loading">
+    <StyledWrapper className="h-screen w-full flex justify-center">
+      <div className="loading grid gap-2">
         <span />
         <span />
         <span />
@@ -14,6 +14,8 @@ const Loader = () => {
     </StyledWrapper>
   );
 };
+
+
 
 const StyledWrapper = styled.div`
   .loading {
